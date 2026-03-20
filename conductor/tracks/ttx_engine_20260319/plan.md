@@ -17,7 +17,7 @@
     - [ ] Implement loading and history management.
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Environment & Data Models' (Protocol in workflow.md)
 
-## Phase 2: AI Orchestration & Scenarios
+## Phase 2: AI Orchestration & Scenarios [checkpoint: ad1ab49]
 - [x] Task: Implement Prompt Templates (`prompt_templates.py`)
     - [ ] Define versioned extraction and narrative prompts.
 - [x] Task: Implement Gemini Orchestrator (`gemini_orchestrator.py`)
@@ -29,7 +29,7 @@
     - [ ] Define `flood_scenario.json` data.
     - [ ] Write tests for scenario loading.
     - [ ] Implement `load_scenario` and `get_inject`.
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: AI Orchestration & Scenarios' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: AI Orchestration & Scenarios' (Protocol in workflow.md)
 
 ## Phase 3: Engine & CLI
 - [ ] Task: Implement TTX Engine (`ttx_engine.py`)
