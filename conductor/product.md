@@ -19,6 +19,7 @@ To provide a low-friction, high-fidelity training environment for emergency mana
 - **Dynamic Infrastructure Tracking:** Tracks the state of critical infrastructure (power, water, fuel, etc.) throughout the exercise.
 - **Automated After Action Report (AAR):** An AI-generated "Hot Wash" report evaluating performance in Command & Control, Resource Management, and Public Information.
 - **Multi-Interface Support:** Includes both a Command Line Interface (CLI) for rapid testing and a FastAPI server for integration with external frontends (e.g., Godot).
+- **Core TTX Engine:** A foundational simulation engine managing turn progression, dual-pass AI orchestration, and state persistence.
 
 ## Target Audience
 - Emergency Management Professionals
