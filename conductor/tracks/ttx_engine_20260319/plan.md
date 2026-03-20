@@ -25,7 +25,7 @@
     - [ ] Implement `extract_actions` with retry logic.
     - [ ] Write tests for narrative generation (mocked API).
     - [ ] Implement `generate_narrative`.
-- [ ] Task: Implement MSEL Loader (`msel_loader.py`)
+- [x] Task: Implement MSEL Loader (`msel_loader.py`)
     - [ ] Define `flood_scenario.json` data.
     - [ ] Write tests for scenario loading.
     - [ ] Implement `load_scenario` and `get_inject`.

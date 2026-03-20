@@ -1,0 +1,42 @@
+{
+  "scenario_id": "ttx_flood_001",
+  "scenario_context": "Severe regional flooding, ICS structure active.",
+  "default_infrastructure": {
+    "power": "Online",
+    "water_distribution": "Nominal",
+    "generators_fuel": 100,
+    "stormwater_status": "Normal",
+    "wells_status": "Normal"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "inject_text": "Flood watch issued for the tri-county area. Sustained heavy rain expected over next 48 hours.",
+      "infrastructure_updates": {}
+    },
+    {
+      "turn": 2,
+      "inject_text": "9 inches of rain have fallen in 6 hours. Rivers are breaching banks. Flash flood warnings in effect.",
+      "infrastructure_updates": {
+        "power": "Outage — multiple sectors",
+        "generators_fuel": "60",
+        "stormwater_status": "Releases occurring"
+      }
+    },
+    {
+      "turn": 3,
+      "inject_text": "Cascading failures reported. Pump station 4 is submerged. Bridge on Highway 12 is compromised.",
+      "infrastructure_updates": {
+        "wells_status": "Flooded — contamination risk",
+        "water_distribution": "Broken mains — reduced pressure"
+      }
+    },
+    {
+      "turn": 4,
+      "inject_text": "Rain subsides, but cresting continues downstream. Recovery phase begins.",
+      "infrastructure_updates": {
+        "generators_fuel": "30"
+      }
+    }
+  ]
+}
