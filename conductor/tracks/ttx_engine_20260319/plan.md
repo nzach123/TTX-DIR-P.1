@@ -32,7 +32,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 2: AI Orchestration & Scenarios' (Protocol in workflow.md)
 
 ## Phase 3: Engine & CLI
-- [ ] Task: Implement TTX Engine (`ttx_engine.py`)
+- [x] Task: Implement TTX Engine (`ttx_engine.py`)
     - [ ] Write tests for turn processing and state transitions.
     - [ ] Implement `TTXEngine` core logic.
     - [ ] Write tests for exercise completion and Hot Wash triggering.
