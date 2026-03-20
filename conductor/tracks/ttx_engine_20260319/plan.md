@@ -1,6 +1,6 @@
 # Implementation Plan: Build core TTX engine and Gemini-driven dual-pass simulation
 
-## Phase 1: Environment & Data Models
+## Phase 1: Environment & Data Models [checkpoint: ca6a761]
 - [x] Task: Project Scaffolding
     - [ ] Create `pyproject.toml` with dependencies.
     - [ ] Set up `_src/ttx_dir/` package structure.
@@ -15,7 +15,7 @@
     - [ ] Implement `StateManager` with atomic write operations.
     - [ ] Write tests for session loading and turn appending.
     - [ ] Implement loading and history management.
-- [ ] Task: Conductor - User Manual Verification 'Phase 1: Environment & Data Models' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 1: Environment & Data Models' (Protocol in workflow.md)
 
 ## Phase 2: AI Orchestration & Scenarios
 - [ ] Task: Implement Prompt Templates (`prompt_templates.py`)
