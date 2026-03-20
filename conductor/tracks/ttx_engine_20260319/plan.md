@@ -20,7 +20,7 @@
 ## Phase 2: AI Orchestration & Scenarios
 - [x] Task: Implement Prompt Templates (`prompt_templates.py`)
     - [ ] Define versioned extraction and narrative prompts.
-- [ ] Task: Implement Gemini Orchestrator (`gemini_orchestrator.py`)
+- [x] Task: Implement Gemini Orchestrator (`gemini_orchestrator.py`)
     - [ ] Write tests for action extraction (mocked API).
     - [ ] Implement `extract_actions` with retry logic.
     - [ ] Write tests for narrative generation (mocked API).
