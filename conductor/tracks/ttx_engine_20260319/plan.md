@@ -36,7 +36,7 @@
     - [ ] Write tests for turn processing and state transitions.
     - [ ] Implement `TTXEngine` core logic.
     - [ ] Write tests for exercise completion and Hot Wash triggering.
-- [ ] Task: Implement CLI Interface (`cli_interface.py`)
+- [x] Task: Implement CLI Interface (`cli_interface.py`)
     - [ ] Create main entry point with dependency injection.
     - [ ] Implement basic input/output loop.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Engine & CLI' (Protocol in workflow.md)
