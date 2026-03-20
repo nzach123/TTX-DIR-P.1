@@ -18,7 +18,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Environment & Data Models' (Protocol in workflow.md)
 
 ## Phase 2: AI Orchestration & Scenarios
-- [ ] Task: Implement Prompt Templates (`prompt_templates.py`)
+- [x] Task: Implement Prompt Templates (`prompt_templates.py`)
     - [ ] Define versioned extraction and narrative prompts.
 - [ ] Task: Implement Gemini Orchestrator (`gemini_orchestrator.py`)
     - [ ] Write tests for action extraction (mocked API).
