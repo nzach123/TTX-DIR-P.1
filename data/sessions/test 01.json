@@ -1,0 +1,23 @@
+{
+  "session_id": "test 01",
+  "player_role": "student",
+  "current_turn": 2,
+  "scenario_context": "Severe regional flooding, ICS structure active.",
+  "infrastructure_status": {
+    "power": "Outage — multiple sectors",
+    "water_distribution": "Nominal",
+    "generators_fuel": 60,
+    "stormwater_status": "Releases occurring",
+    "wells_status": "Normal"
+  },
+  "turn_history": [
+    {
+      "turn": 1,
+      "inject_delivered": "Flood watch issued for the tri-county area. Sustained heavy rain expected over next 48 hours.",
+      "player_raw_input": "issue warning on alert system",
+      "extracted_ics_actions": [
+        "issue warning on alert system"
+      ]
+    }
+  ]
+}

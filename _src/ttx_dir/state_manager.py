@@ -1,8 +1,6 @@
-import os
 import json
 import logging
 from pathlib import Path
-from typing import Optional
 from ttx_dir.models import SessionState, TurnRecord, InfrastructureStatus
 
 logger = logging.getLogger(__name__)
@@ -13,6 +11,7 @@ class StateManager:
         self.session_dir.mkdir(parents=True, exist_ok=True)
 
     def _get_path(self, session_id: str) -> Path:
+        """Return the filesystem path for a session's JSON file."""
         return self.session_dir / f"{session_id}.json"
 
     def create_session(self, session_id: str, player_role: str, scenario_context: str) -> SessionState:
@@ -44,8 +43,7 @@ class StateManager:
         with open(tmp_path, "w") as f:
             f.write(state.model_dump_json(indent=2))
         
-        # Ensure OS flushes to disk
-        os.replace(tmp_path, path)
+        tmp_path.replace(path)
         logger.debug(f"Saved session {state.session_id} to {path}")
 
     def append_turn(self, state: SessionState, record: TurnRecord) -> SessionState:

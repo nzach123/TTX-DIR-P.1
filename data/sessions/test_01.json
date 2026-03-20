@@ -1,0 +1,51 @@
+{
+  "session_id": "test_01",
+  "player_role": "student",
+  "current_turn": 5,
+  "scenario_context": "Severe regional flooding, ICS structure active.",
+  "infrastructure_status": {
+    "power": "Outage — multiple sectors",
+    "water_distribution": "Broken mains — reduced pressure",
+    "generators_fuel": 30,
+    "stormwater_status": "Releases occurring",
+    "wells_status": "Flooded — contamination risk"
+  },
+  "turn_history": [
+    {
+      "turn": 1,
+      "inject_delivered": "Flood watch issued for the tri-county area. Sustained heavy rain expected over next 48 hours.",
+      "player_raw_input": "issue flood warning to the affted area",
+      "extracted_ics_actions": [
+        "issue flood warning to the affted area"
+      ]
+    },
+    {
+      "turn": 2,
+      "inject_delivered": "9 inches of rain have fallen in 6 hours. Rivers are breaching banks. Flash flood warnings in effect.",
+      "player_raw_input": "have the police chief to plea on the tv to evacuate are they will die",
+      "extracted_ics_actions": [
+        "Request police chief to make a public appeal on television",
+        "Order Evacuation"
+      ]
+    },
+    {
+      "turn": 3,
+      "inject_delivered": "Cascading failures reported. Pump station 4 is submerged. Bridge on Highway 12 is compromised.",
+      "player_raw_input": "issue a state of emergance, identify weak areas, and issue persoonel to sandbag",
+      "extracted_ics_actions": [
+        "Issue a state of emergency",
+        "Identify weak areas",
+        "Issue personnel to sandbag"
+      ]
+    },
+    {
+      "turn": 4,
+      "inject_delivered": "Rain subsides, but cresting continues downstream. Recovery phase begins.",
+      "player_raw_input": "start search and rescue, call in pumps to pump out water",
+      "extracted_ics_actions": [
+        "start search and rescue",
+        "call in pumps to pump out water"
+      ]
+    }
+  ]
+}

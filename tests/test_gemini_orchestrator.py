@@ -11,6 +11,10 @@ def mock_genai_client():
 def orchestrator(mock_genai_client):
     return GeminiOrchestrator(api_key="test-key", model="gemini-2.0-flash")
 
+def test_empty_api_key_raises():
+    with pytest.raises(ValueError, match="GEMINI_API_KEY is required"):
+        GeminiOrchestrator(api_key="")
+
 def test_extract_actions_success(mock_genai_client, orchestrator):
     mock_response = MagicMock()
     mock_response.text = '["Action 1", "Action 2"]'
@@ -44,3 +48,4 @@ def test_extract_actions_retry_on_invalid_json(mock_genai_client, orchestrator):
     actions = orchestrator.extract_actions("Some input")
     assert actions == ["Fixed"]
     assert mock_genai_client.models.generate_content.call_count == 2
+

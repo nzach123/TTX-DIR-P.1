@@ -2,13 +2,8 @@ import pytest
 import json
 from pathlib import Path
 from ttx_dir.state_manager import StateManager
-from ttx_dir.models import SessionState, InfrastructureStatus, TurnRecord
+from ttx_dir.models import TurnRecord
 
-@pytest.fixture
-def session_dir(tmp_path):
-    d = tmp_path / "sessions"
-    d.mkdir()
-    return d
 
 def test_create_session(session_dir):
     manager = StateManager(session_dir)

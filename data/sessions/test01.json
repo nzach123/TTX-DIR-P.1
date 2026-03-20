@@ -1,0 +1,14 @@
+{
+  "session_id": "test01",
+  "player_role": "student",
+  "current_turn": 1,
+  "scenario_context": "Severe regional flooding, ICS structure active.",
+  "infrastructure_status": {
+    "power": "Online",
+    "water_distribution": "Nominal",
+    "generators_fuel": 100,
+    "stormwater_status": "Normal",
+    "wells_status": "Normal"
+  },
+  "turn_history": []
+}

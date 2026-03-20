@@ -25,11 +25,11 @@ def test_session_state_creation():
 
 def test_session_state_turn_validation():
     with pytest.raises(ValidationError):
-        # turn must be between 1 and 4 (from implementation_plan)
+        # current_turn must be >= 1 (ge=1 constraint)
         SessionState(
             session_id="test",
             player_role="test",
-            current_turn=5,
+            current_turn=0,
             scenario_context="test",
             infrastructure_status=InfrastructureStatus()
         )

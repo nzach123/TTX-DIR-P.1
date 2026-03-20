@@ -1,4 +1,6 @@
-from typing import List, Dict
+import json
+from typing import Any
+
 
 def extraction_prompt(player_input: str) -> str:
     """Pass 1: Extract structured ICS actions from player input."""
@@ -12,10 +14,10 @@ Player Input: "{player_input}"
 JSON Output:"""
 
 def narrative_prompt(
-    extracted_actions: List[str], 
+    extracted_actions: list[str], 
     inject_text: str, 
-    infrastructure: Dict[str, str], 
-    turn_history: List[Dict]
+    infrastructure: dict[str, Any], 
+    turn_history: list[dict]
 ) -> str:
     """Pass 2: Generate narrative consequences based on actions and state."""
     history_str = "\n".join([f"Turn {t['turn']}: {t['player_raw_input']}" for t in turn_history[-2:]])
@@ -39,8 +41,9 @@ Recent History:
 Provide a concise narrative response (2-3 paragraphs) describing the immediate results of these actions and the evolving situation.
 Narrative:"""
 
-def hotwash_prompt(full_session: Dict) -> str:
+def hotwash_prompt(full_session: dict) -> str:
     """Generate the After Action Report (AAR) / Hot Wash."""
+    session_json = json.dumps(full_session, indent=2, default=str)
     return f"""
 You are a senior emergency management evaluator.
 Analyze the following tabletop exercise session and provide a formal After Action Report (AAR).
@@ -50,7 +53,7 @@ Grade the performance in:
 3. Public Information
 
 Session Data:
-{full_session}
+{session_json}
 
 Provide a summary, grades (A-F), and recommendations.
 Report:"""

@@ -24,7 +24,10 @@ def main():
     state_manager = StateManager(session_dir)
     orchestrator = GeminiOrchestrator(api_key)
     scenario_data = load_scenario(scenario_path)
-    engine = TTXEngine(state_manager, orchestrator, scenario_data["turns"])
+    engine = TTXEngine(
+        state_manager, orchestrator,
+        scenario_data.turns, scenario_data.scenario_context
+    )
 
     print("=== TTX-DIR Simulation ===")
     session_id = input("Enter session ID (e.g., test_01): ").strip()
@@ -45,7 +48,8 @@ def main():
         narrative, next_inject, state = engine.process_turn(state, player_input)
         
         print(f"\nNarrative: {narrative}")
-        inject_text = next_inject
+        if next_inject is not None:
+            inject_text = next_inject
 
     print("\n=== Exercise Complete ===")
     print("Generating Hot Wash report...")

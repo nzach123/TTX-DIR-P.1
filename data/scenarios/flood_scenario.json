@@ -19,7 +19,7 @@
       "inject_text": "9 inches of rain have fallen in 6 hours. Rivers are breaching banks. Flash flood warnings in effect.",
       "infrastructure_updates": {
         "power": "Outage — multiple sectors",
-        "generators_fuel": "60",
+        "generators_fuel": 60,
         "stormwater_status": "Releases occurring"
       }
     },
@@ -35,7 +35,7 @@
       "turn": 4,
       "inject_text": "Rain subsides, but cresting continues downstream. Recovery phase begins.",
       "infrastructure_updates": {
-        "generators_fuel": "30"
+        "generators_fuel": 30
       }
     }
   ]
