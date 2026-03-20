@@ -5,7 +5,7 @@
     - [ ] Create `pyproject.toml` with dependencies.
     - [ ] Set up `_src/ttx_dir/` package structure.
     - [ ] Create `.env.example` and `GEMINI.md`.
-- [ ] Task: Implement Data Models (`models.py`)
+- [x] Task: Implement Data Models (`models.py`)
     - [ ] Write tests for `InfrastructureStatus` and `TurnRecord`.
     - [ ] Implement `InfrastructureStatus` and `TurnRecord` models.
     - [ ] Write tests for `SessionState` and `MSELInject`.
