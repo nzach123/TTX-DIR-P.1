@@ -31,7 +31,7 @@
     - [ ] Implement `load_scenario` and `get_inject`.
 - [x] Task: Conductor - User Manual Verification 'Phase 2: AI Orchestration & Scenarios' (Protocol in workflow.md)
 
-## Phase 3: Engine & CLI
+## Phase 3: Engine & CLI [checkpoint: 9e55f32]
 - [x] Task: Implement TTX Engine (`ttx_engine.py`)
     - [ ] Write tests for turn processing and state transitions.
     - [ ] Implement `TTXEngine` core logic.
@@ -39,4 +39,4 @@
 - [x] Task: Implement CLI Interface (`cli_interface.py`)
     - [ ] Create main entry point with dependency injection.
     - [ ] Implement basic input/output loop.
-- [ ] Task: Conductor - User Manual Verification 'Phase 3: Engine & CLI' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 3: Engine & CLI' (Protocol in workflow.md)
