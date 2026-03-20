@@ -1,0 +1,32 @@
+[project]
+name = "ttx-dir"
+version = "0.1.0"
+description = "AI-driven tabletop exercise simulator for emergency management"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+    "google-genai",
+    "pydantic>=2.0",
+    "python-dotenv",
+    "fastapi",
+    "uvicorn[standard]"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+    "pytest-cov"
+]
+
+[project.scripts]
+ttx-dir = "ttx_dir.cli_interface:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["_src"]

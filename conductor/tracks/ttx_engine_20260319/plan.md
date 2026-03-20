@@ -1,7 +1,7 @@
 # Implementation Plan: Build core TTX engine and Gemini-driven dual-pass simulation
 
 ## Phase 1: Environment & Data Models
-- [ ] Task: Project Scaffolding
+- [x] Task: Project Scaffolding
     - [ ] Create `pyproject.toml` with dependencies.
     - [ ] Set up `_src/ttx_dir/` package structure.
     - [ ] Create `.env.example` and `GEMINI.md`.
