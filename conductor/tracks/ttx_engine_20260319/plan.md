@@ -10,7 +10,7 @@
     - [ ] Implement `InfrastructureStatus` and `TurnRecord` models.
     - [ ] Write tests for `SessionState` and `MSELInject`.
     - [ ] Implement `SessionState` and `MSELInject` models.
-- [ ] Task: Implement State Manager (`state_manager.py`)
+- [x] Task: Implement State Manager (`state_manager.py`)
     - [ ] Write tests for session creation and saving.
     - [ ] Implement `StateManager` with atomic write operations.
     - [ ] Write tests for session loading and turn appending.
